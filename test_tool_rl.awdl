@@ -1,0 +1,13 @@
+__start__
+
+string user_query: "查出2026年最新一届奥斯卡最佳导演是谁。先使用web_search工具，再强制使用web_fetch工具"
+string final_answer
+
+# 直接使用合法的 agent 节点，它一定会触发大模型的工具调用漏洞！
+agent: {
+    profile: "openrouter_chat"
+    prompt: user_query
+    response: final_answer
+}
+
+__end__

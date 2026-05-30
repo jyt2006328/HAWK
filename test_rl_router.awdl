@@ -1,0 +1,9 @@
+__start__
+string user_query: "请帮我查一下阿司匹林的最新医学文献。请必须严格以JSON格式输出，包含 tool 和 query 字段，例如 {'tool': 'pubmed_search', 'query': 'aspirin'}"
+string agent_response
+
+qwen: {
+    prompt: user_query,
+    response: agent_response
+}
+__end__
