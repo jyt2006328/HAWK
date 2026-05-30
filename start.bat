@@ -1,0 +1,6 @@
+@echo off
+echo 正在启动 HAWK 后端 (调度中心)...
+start cmd /k "venv\Scripts\activate && python -m uvicorn apps.api.main:app --reload --port 8000"
+
+echo 正在启动 HAWK 前端 (接待大厅)...
+start cmd /k "cd apps\web && npm run dev"
